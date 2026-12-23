@@ -1,14 +1,14 @@
-# Chess Engine
+# Chess engine
 
-Simple chess engine i made to learn minimax and alpha beta pruning algorithm
-not very optimized but working well. This version is engine vs engine, I will push the code for player vs engine soon.
+A chess engine in Python that I wrote to learn minimax search and alpha-beta pruning. You can play against it in the terminal.
 
-**Core algorithm**: minimax and alpha beta pruning  
-**Evaluation**: material balance, positional scoring, simple tactical bonuses (based on https://www.chessprogramming.org/Evaluation)
+```bash
+pip install python-chess
+python game.py
+```
 
-## Dependency
-- python-chess
+- **Search:** minimax with alpha-beta pruning, 3 plies by default. Moves of equal value are chosen at random.
+- **Evaluation:** material, piece-square tables, and small bonuses or penalties for checks, captures, promotions and threatened pieces, based on the [Chess Programming Wiki](https://www.chessprogramming.org/Evaluation).
+- **Strength:** has beaten online bots rated up to about 1700.
 
-## TODO
-- Add more evaluation metrices to improve overall performance
-- Work towards optimization (current version was just to study the algorithm)
+Next steps: move ordering, a transposition table and quiescence search.
